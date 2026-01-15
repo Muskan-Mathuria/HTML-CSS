@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<p><div style="height:50px; background: radial-gradient(ellipse,rgba(255, 0, 81, 0.482),black);" ><CENTER><H1>
+  <marquee behavior="alternate" direction="right">WELCOME!! TO A "ANIME WORLD"🗡️⛩️🔥</marquee></H1></CENTER></div>
+<HR color="black">
+<HR color="red"></p>
+  <center><table border="5PX"><tr>
+  <th>
+    <a href="#home">HOME</a>||
+    <a href="#video">VIDEO</a>||
+    <a href="#gallery">GALLERY</a>||
+    <a href="#about">ABOUT</a>
+    
+    </th>
+</tr></table></center></p>
+<style>
+  #a1{
+    height: 150px;
+    width: 150px;
+    background-image: url(/tk.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+  }
+  #a1:hover{
+    padding: 50px;
+    background-image: url(/tk2.jpg);
+    border:10% double darkred;
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(0, 102, 255),
+    -3px -3px 10px rgb(0, 0, 0),
+    30px 3px 50px rgb(0, 51, 139);
+    transform: scale(1.-2);
+    transition: 2s;
+
+  }
+
+  #a2{
+    height: 150px;
+    width: 150px;
+    background-image: url(/nk.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+  }
+#a2:hover{
+    padding: 50px;
+    background-image: url(/nk2.jpg);
+    border:10% double darkred;
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px red,
+    -3px -3px 10px black,
+    30px 3px 50px darkred;
+    transform: scale(1.-2);
+    transition: 2s;
+}
+#a3{
+  height: 150px;
+    width: 150px;
+    background-image: url(/za.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+}
+#a3:hover{
+    padding: 50px;
+    background-image: url(/za2.jpg);
+    border:10% double rgb(139, 134, 0);
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(255, 255, 0),
+    -3px -3px 10px black,
+    30px 3px 50px rgb(214, 225, 16);
+    transform: scale(1.-2);
+    transition: 2s;
+}
+
+#c1{
+  display: flex;
+  gap: 40px;
+  background: linear-gradient(20deg,rgb(108, 13, 13), black, red);
+}
+
+#p1{
+     height: 150px;
+     width: 150px;
+    background-image: url(/ih.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+}
+#p1:hover{
+  padding: 50px;
+    background-image: url(/ih2.jpg);
+    border:10% double rgb(0, 60, 139);
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(0, 21, 255),
+    -3px -3px 10px black,
+    30px 3px 50px rgb(32, 15, 129);
+    transform: scale(1.-2);
+    transition: 2s;
+}
+#p2{
+    height: 150px;
+    width: 150px;
+    background-image: url(/kr.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+}
+
+#p2:hover{
+   padding: 50px;
+    background-image: url(/kr1.jpg);
+    border:10% double rgb(139, 0, 12);
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(255, 42, 0),
+    -3px -3px 10px black,
+    30px 3px 50px rgb(208, 3, 3);
+    transform: scale(1.-2);
+    transition: 2s;
+}
+#p3{
+  height: 150px;
+    width: 150px;
+    background-image: url(/e.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+}
+#p3:hover{
+  padding: 50px;
+    background-image: url(/e2.jpg);
+    border:10% double rgb(16, 0, 139);
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(0, 68, 255),
+    -3px -3px 10px black,
+    30px 3px 50px rgb(3, 47, 208);
+    transform: scale(1.-2);
+    transition: 2s;
+}
+ #c2{
+  display: flex;
+  gap: 40px;
+    background: linear-gradient(20deg,rgb(108, 13, 13), black, red);
+}
+ #a4{
+  height: 150px;
+    width: 150px;
+    background-image: url(/sk.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+ }
+
+ #a4:hover{
+   padding: 50px;
+    background-image: url(/sk2.jpg);
+    border:10% double rgb(16, 0, 139);
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(0, 68, 255),
+    -3px -3px 10px black,
+    30px 3px 50px rgb(3, 47, 208);
+    transform: scale(1.-2);
+    transition: 2s;
+    
+ }
+
+
+ #p4{
+    height: 150px;
+    width: 150px;
+    background-image: url(/gt.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+ }
+
+ #p4:hover{
+   padding: 50px;
+    background-image: url(/gt2.jpg);
+    border:10% double rgb(16, 0, 139);
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(0, 68, 255),
+    -3px -3px 10px black,
+    30px 3px 50px rgb(3, 47, 208);
+    transform: scale(1.-2);
+    transition: 2s;
+   }
+
+   #p5{
+    height: 150px;
+    width: 150px;
+    background-image: url(/m.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+  }
+
+  #p5:hover{
+    padding: 50px;
+    background-image: url(/m2.jpg);
+    border:10% double rgb(16, 0, 139);
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(0, 68, 255),
+    -3px -3px 10px black,
+    30px 3px 50px rgb(3, 47, 208);
+    transform: scale(1.-2);
+    transition: 2s;
+
+  }
+
+   #a5{
+    height: 150px;
+    width: 150px;
+    background-image: url(/mk.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+}
+
+#a5:hover{
+  padding: 50px;
+    background-image: url(/mk2.avif);
+    border:10% double rgb(16, 0, 139);
+    border-radius: 10%;
+    box-shadow: 3px 3px 10px rgb(0, 68, 255),
+    -3px -3px 10px black,
+    30px 3px 50px rgb(3, 47, 208);
+    transform: scale(1.-2);
+    transition: 2s;
+
+}
+
+
+#c3{
+  display: flex;
+  gap: 40px;
+    background: linear-gradient(20deg,rgb(108, 13, 13), black, red);
+}
+
+</style>
+
+<div style="height:50px; background: radial-gradient(ellipse,red,black);" >
+  <CENTER><H1><marquee behavior="alternate" direction="right">DEMON SLAYER🔥🗡️⛩️ </marquee></H1></CENTER></div>
+<hr color="black">
+<hr color="mehroon"
+
+<body>
+    <section id="#video">
+  <center> <video src="/demon-slayer-corps.1920x1080.mp4" height="820" width="1280PX" loop muted autoplay></video>
+  </body></center></section>
+  <hr color="black">
+  <hr color="red">
+
+  <marquee  bgcolor="darkgray" behavior="alternate" direction="right"><h3>👤CHARACTER's IMAGES WITH ANIMATION👤</h3></marquee>
+<section id="#gallery">
+  <div id="c1">
+  <div id="a1"><h5>Tanjiro kamada</h5></div>
+  <div id="a2"></div>
+  <div id="a3"></div>
+  <div id="a4"></div>
+  <div id="a5"></div>
+
+  </div>
+  <hr color="red">
+  <hr color="blue">
+  
+  <div id="c2">
+    <div id="p1"></div>
+    <div id="p2"></div>
+    <div id="p3"></div>
+    <div id="p4"></div>
+    <div id="p5"></div>
+  </div>
+  <hr color="red">
+  <hr color="blue"> 
+
+  <div id="c3">
+    
+    <div id=""></div>
+    <div id="b3"></div>
+  </div>
+
+
+  
+</section>
+
+    
+</body>
+</html>
